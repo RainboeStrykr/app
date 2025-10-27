@@ -21,5 +21,5 @@ path(X, Y) <= edge(X, Z) & path(Z, Y)
 # Queries
 print("All reachable nodes from A:")
 print(path('A', Y))
-print("\nPath lengths from A to E:")
-print(path_length('A', 'E', L))
+print("\nPath lengths from A to C:")
+print(path_length('A', 'C', L))
