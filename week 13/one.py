@@ -1,5 +1,4 @@
 from automata.fa.dfa import DFA
-
 dfa = DFA(
     states={'q0', 'q1', 'q2', 'q3'},
     input_symbols={'0', '1'},

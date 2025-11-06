@@ -1,0 +1,15 @@
+Welcome to the TCP File Transfer Demo!
+
+This is a real-time file upload system.
+
+Features:
+- Client sends any text file to the server
+- Server saves the file locally
+- Server displays the file content immediately
+- Upload multiple files in one session
+
+Try uploading different text files to see how it works!
+
+End of test file.
+
+
